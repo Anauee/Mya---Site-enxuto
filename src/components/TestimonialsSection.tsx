@@ -42,7 +42,7 @@ export default function TestimonialsSection() {
             fontFamily: "'Manrope', sans-serif",
             letterSpacing: '-0.02em'
           }}>
-            Quem usa, não volta atrás
+            Quem usa, <span style={{ color: 'var(--accent-color)' }}>não <br /> volta atrás</span>
           </h2>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', fontSize: '1rem', color: '#4b5563', fontFamily: "'Manrope', sans-serif" }}>
             <svg viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">

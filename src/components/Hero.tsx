@@ -133,9 +133,9 @@ export default function Hero() {
 
         {/* Title Block - MOBILE ONLY */}
         <div className="hero-title-wrapper mobile-title" style={{ textAlign: 'center', padding: '0 5px', marginBottom: '20px' }}>
-          <h1 style={{ fontSize: 'clamp(2.4rem, 8.5vw, 3.8rem)', lineHeight: '1.2', color: 'var(--text-color)', margin: 0, fontWeight: 400, letterSpacing: '-0.02em' }}>
-            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Pare de perder vendas no</span>
-            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Whats</span>
+          <h1 style={{ fontSize: 'clamp(2.2rem, 8vw, 3.8rem)', lineHeight: '1.2', color: 'var(--text-color)', margin: 0, fontWeight: 400, letterSpacing: '-0.02em' }}>
+            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Pare de perder</span>
+            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>vendas no Whats</span>
             <span className="highlight-text" style={{ display: 'block', whiteSpace: 'nowrap' }}>por falta de resposta</span>
           </h1>
         </div>
