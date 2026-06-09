@@ -49,7 +49,7 @@ export default function EraSection() {
             lineHeight: 1.3,
             margin: 0
           }}>
-            Leve seu negócio para a era <br /> da inteligência artificial <span style={{ color: '#22d3ee' }}>estratégica para:</span>
+            Pronto pra parar de perder <br /> vendas no WhatsApp <span style={{ color: '#22d3ee' }}>e:</span>
           </h2>
 
           <ul style={{

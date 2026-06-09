@@ -120,14 +120,13 @@ export default function Hero() {
         {/* Title Block - DESKTOP ONLY */}
         <div className="hero-title-wrapper desktop-title" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', padding: '0 20px' }}>
           <div className="static-line-container" style={{ margin: 0, padding: 0, transform: 'translateX(-45px)' }}>
-            <h1 className="line-one" style={{ fontSize: 'clamp(2.5rem, 7.5vw, 108px)', whiteSpace: 'nowrap', lineHeight: '1.1', margin: 0 }}>
-              Empresário, pare de perder
+            <h1 className="line-one" style={{ fontSize: 'clamp(2rem, 6vw, 90px)', whiteSpace: 'nowrap', lineHeight: '1.1', margin: 0 }}>
+              Pare de perder vendas no
             </h1>
           </div>
           <div className="animated-line-container" style={{ margin: '1px 0 0 0', padding: 0, transform: 'translateX(45px)' }}>
-            <div className="line-two" style={{ fontSize: 'clamp(2.5rem, 7.5vw, 108px)', whiteSpace: 'nowrap', lineHeight: '1.1', margin: 0 }}>
-              <span className="static-text">leads, </span>
-              <span className="highlight-text">clientes e dinheiro!</span>
+            <div className="line-two" style={{ fontSize: 'clamp(2rem, 6vw, 90px)', whiteSpace: 'nowrap', lineHeight: '1.1', margin: 0 }}>
+              Whats <span className="highlight-text">por falta de resposta</span>
             </div>
           </div>
         </div>
@@ -135,9 +134,9 @@ export default function Hero() {
         {/* Title Block - MOBILE ONLY */}
         <div className="hero-title-wrapper mobile-title" style={{ textAlign: 'center', padding: '0 5px', marginBottom: '20px' }}>
           <h1 style={{ fontSize: 'clamp(2.4rem, 8.5vw, 3.8rem)', lineHeight: '1.2', color: 'var(--text-color)', margin: 0, fontWeight: 400, letterSpacing: '-0.02em' }}>
-            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Empresário, pare</span>
-            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>de perder leads,</span>
-            <span className="highlight-text" style={{ display: 'block', whiteSpace: 'nowrap' }}>clientes e dinheiro!</span>
+            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Pare de perder vendas no</span>
+            <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Whats</span>
+            <span className="highlight-text" style={{ display: 'block', whiteSpace: 'nowrap' }}>por falta de resposta</span>
           </h1>
         </div>
 
@@ -176,7 +175,7 @@ export default function Hero() {
           {/* RIGHT: Copy & CTA */}
           <div className="hero-copy">
             <p className="hero-description">
-              Automatize seu atendimento e vendas com uma IA humanizada.
+              Com uma IA humanizada que atende, qualifica e organiza cada lead num CRM visual
             </p>
             <div className="hero-actions">
               <a href="https://wa.me/5511964435210?text=Ol%C3%A1!%20Gostaria%20de%20testar%20minha%20IA%20de%20gra%C3%A7a." target="_blank" rel="noopener noreferrer" className="btn-primary utmify-checkout">Quero testar minha IA de atendimento de graça</a>

@@ -7,6 +7,7 @@ import Hero from '@/components/Hero';
 import Features from '@/components/Features';
 import ScrollReveal from '@/components/ScrollReveal';
 import VideoSection from '@/components/VideoSection';
+import TestimonialsSection from '@/components/TestimonialsSection';
 import EraSection from '@/components/EraSection';
 
 // Dynamic imports (Code Splitting) for heavy client components below the fold
@@ -14,7 +15,6 @@ const WaveMarquee = dynamic(() => import('@/components/WaveMarquee'), { ssr: fal
 const WorkflowSteps = dynamic(() => import('@/components/WorkflowSteps'), { ssr: false });
 const ImpactQuote = dynamic(() => import('@/components/ImpactQuote'), { ssr: false });
 const CTASection = dynamic(() => import('@/components/CTASection'), { ssr: false });
-const FAQSection = dynamic(() => import('@/components/FAQSection'), { ssr: false });
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: false });
 
 export default function Home() {
@@ -62,8 +62,8 @@ export default function Home() {
       <Hero />
       <VideoSection />
       <WorkflowSteps />
+      <TestimonialsSection />
       <EraSection />
-      <FAQSection />
       <Footer />
     </main>
   );
