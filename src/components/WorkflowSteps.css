@@ -1,0 +1,176 @@
+.workflow-section {
+  width: 100%;
+  background: white;
+  position: relative;
+  padding: 80px 0 60px 0;
+  z-index: 5;
+  overflow: hidden;
+}
+
+.workflow-container {
+  max-width: 1250px;
+  margin: 0 auto;
+  position: relative;
+  padding: 0 1rem; /* Reduzido de 2rem para 1rem para dar espaço à fonte maior no mobile */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.workflow-title-wrapper {
+  text-align: center;
+  margin-bottom: 70px;
+  width: 100%;
+}
+
+.workflow-title-wrapper h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.2rem, 8vw, 3.5rem); /* Exatamente o mesmo tamanho da VideoSection */
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.workflow-content-split {
+  display: flex;
+  width: 100%;
+  align-items: center; 
+  justify-content: space-between;
+  gap: 80px; 
+}
+
+.workflow-left-col {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.workflow-main-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  transform: scale(1.15); /* Scales the image up slightly to match the bold presence of the Hero section */
+}
+
+.workflow-right-col {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch; /* Fill height */
+}
+
+.workflow-dark-box {
+  padding: 60px 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+}
+
+.workflow-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center; /* Image has text centered */
+}
+
+.workflow-item h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: 0.05em;
+}
+
+.workflow-item p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.workflow-divider {
+  width: 100%;
+  height: 2px;
+  border-bottom: 3px dotted #cbd5e1; /* Lighter dotted line like image */
+}
+
+.workflow-cta {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 0 20px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.cta-button {
+  padding: 16px 34px;
+  background: var(--btn-color);
+  color: white;
+  border-radius: 40px;
+  font-weight: 600;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.15rem;
+  box-shadow: 0 4px 15px rgba(135, 176, 5, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+}
+
+.cta-button:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(135, 176, 5, 0.3);
+}
+
+@media (max-width: 1024px) {
+  .workflow-content-split {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .workflow-left-col {
+    width: 100%;
+  }
+
+  .workflow-right-col {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .workflow-dark-box {
+    clip-path: none;
+    border-radius: 24px;
+    padding: 40px 20px;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .workflow-section {
+    padding: 60px 0;
+  }
+  
+  .workflow-title-wrapper h2 {
+    font-size: 1.6rem;
+    padding: 0 10px;
+  }
+
+  .cta-button {
+    width: 90%;
+    min-width: unset;
+    padding: 16px 24px;
+    white-space: normal;
+    text-align: center;
+  }
+}

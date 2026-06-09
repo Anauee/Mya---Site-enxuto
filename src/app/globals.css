@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #050505;
+  --text-muted: #666666;
+  --accent-color: #0d7590;
+  --accent-dark: #024b57;
+  --btn-color: #87b005;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --glass-bg: rgba(255, 255, 255, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: clip; /* Modern alternative that doesn't break sticky! */
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  color: inherit;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
+
+/* Distorted Glass effect using SVG filter */
+.distorted-glass {
+  background: rgba(20, 20, 25, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  /* The actual distortion is applied to a pseudo-element or via backdrop-filter url(#distortion) */
+  /* Since backdrop-filter url() has mixed browser support, we will use standard blur combined with a subtle background texture or rely on the SVG filter overlay in the component. */
+}
+
+/* Base Layout utility */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+/* Utility to break lines only on desktop */
+@media (max-width: 768px) {
+  .desktop-break {
+    display: none;
+  }
+}
+
+/* Utility to break lines only on mobile */
+@media (min-width: 769px) {
+  .mobile-break {
+    display: none;
+  }
+}
+
+/* Forçar botões a terem o mesmo tamanho do Hero no mobile */
+@media (max-width: 768px) {
+  .btn-mobile-hero {
+    padding: 12px 20px !important;
+    font-size: 1rem !important;
+    white-space: normal !important;
+    height: auto !important;
+    line-height: 1.3 !important;
+    width: 100% !important;
+    max-width: 300px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+  }
+  
+  .era-mobile-spacing {
+    padding-bottom: 0 !important;
+  }
+}
